@@ -1629,12 +1629,12 @@ body.lightbox-lock{overflow:visible}
 <span class="dv-name">완성작</span><small class="dv-sub">포트폴리오</small>
 </div>
 <article class="work" data-category="complete">
-<div class="thumb zoom-wrap"><img alt="개인작" class="zoomable-image" data-lightbox-group="portfolio" decoding="async" src="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" data-full="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" data-ratio="0.75" data-video="https://norangkko.github.io/artmug/assets/개인작/아이리/video.mp4" data-poster="https://norangkko.github.io/artmug/assets/개인작/아이리/video-poster.jpg"/><video class="thumb-video" src="https://norangkko.github.io/artmug/assets/개인작/아이리/video-thumb.mp4" poster="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
-<div class="work-info"><b>개인작</b></div>
-</article>
-<article class="work" data-category="complete">
 <div class="thumb zoom-wrap"><img alt="츠키네시유님" class="zoomable-image" data-lightbox-group="portfolio" decoding="async" src="https://norangkko.github.io/artmug/assets/video/tsukinesiyu.jpg" data-full="https://norangkko.github.io/artmug/assets/video/tsukinesiyu.jpg" data-ratio="1.015" data-video="https://norangkko.github.io/artmug/assets/video/tsukinesiyu.mp4" data-poster="https://norangkko.github.io/artmug/assets/video/tsukinesiyu-poster.jpg"/><video class="thumb-video" src="https://norangkko.github.io/artmug/assets/video/tsukinesiyu-thumb.mp4" poster="https://norangkko.github.io/artmug/assets/video/tsukinesiyu.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
 <div class="work-info"><b>츠키네시유님</b></div>
+</article>
+<article class="work" data-category="complete">
+<div class="thumb zoom-wrap"><img alt="예송님(개인작)" class="zoomable-image" data-lightbox-group="portfolio" decoding="async" src="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" data-full="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" data-ratio="0.75" data-video="https://norangkko.github.io/artmug/assets/개인작/아이리/video.mp4" data-poster="https://norangkko.github.io/artmug/assets/개인작/아이리/video-poster.jpg"/><video class="thumb-video" src="https://norangkko.github.io/artmug/assets/개인작/아이리/video-thumb.mp4" poster="https://norangkko.github.io/artmug/assets/개인작/아이리/video.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+<div class="work-info"><b>예송님(개인작)</b></div>
 </article>
 <article class="work" data-category="complete">
 <div class="thumb zoom-wrap"><img alt="뉴이님" class="zoomable-image" data-lightbox-group="portfolio" decoding="async" src="https://norangkko.github.io/artmug/assets/video/newy.jpg" data-full="https://norangkko.github.io/artmug/assets/video/newy.jpg" data-ratio="1.823" data-video="https://norangkko.github.io/artmug/assets/video/newy.mp4" data-poster="https://norangkko.github.io/artmug/assets/video/newy-poster.jpg"/><video class="thumb-video" src="https://norangkko.github.io/artmug/assets/video/newy-thumb.mp4" poster="https://norangkko.github.io/artmug/assets/video/newy.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
@@ -2318,7 +2318,7 @@ function fallbackCopy(text, callback, savedScrollX = window.scrollX, savedScroll
       title = title
         .replace(/\s*완성작\s*$/,'')
         .replace(/개인작\s+(\d+)/g,'개인작$1');
-      title += ' 완성작 포트폴리오';
+      title += /개인작/.test(title) ? ' 포트폴리오' : ' 완성작 포트폴리오';
     } else if (category === 'shape') {
       title = title.replace(/\s*성형\s*$/,'');
       title += ' 성형 포트폴리오';
